@@ -1,5 +1,5 @@
 # Анализ RFSD (Russian Financial Statements Database)
-
+[ссылка на репозиторий](https://github.com/kayanme/work2/blob/main/README.md)
 ## Описание данных
 RFSD — открытая база финансовой отчетности российских фирм (2011–2025), 
 партиционированная по годам в формате Parquet. Содержит ~187 финансовых 
